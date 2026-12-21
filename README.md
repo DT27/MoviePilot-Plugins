@@ -95,3 +95,5 @@ GitHub 仓库的 `main` 分支；仓库地址通过 `PLUGIN_MARKET` 配置，多
 - [FAQ 索引](./docs/FAQ.md)
 - [插件仓测试说明](./tests/README.md)
 - [MoviePilot-Frontend V3 模块联邦指南](https://github.com/jxxghp/MoviePilot-Frontend/blob/v3/docs/module-federation-guide.md)
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
